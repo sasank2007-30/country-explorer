@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Explorer App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Country Explorer</h1>
+      <p>Search any country to view live demographic, geographic, and cultural data.</p>
+    </header>
+
+    <form id="search-form" class="search-bar" novalidate>
+      <input
+        type="text"
+        id="country-input"
+        placeholder="Enter a country name (e.g., India, Japan, Brazil)..."
+        autocomplete="off"
+        aria-label="Country name"
+      />
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <div class="quick-picks" aria-label="Quick country suggestions">
+      <span>Try:</span>
+      <button type="button" class="chip" data-country="India">India</button>
+      <button type="button" class="chip" data-country="Japan">Japan</button>
+      <button type="button" class="chip" data-country="Germany">Germany</button>
+      <button type="button" class="chip" data-country="Brazil">Brazil</button>
+    </div>
+
+    <div id="status-message" class="status-message hidden" role="status"></div>
+    <div id="loader" class="loader hidden" aria-label="Loading"></div>
+
+    <main id="results-container" class="results-grid"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
