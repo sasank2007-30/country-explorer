@@ -12,10 +12,6 @@ A responsive web application built with **HTML5, CSS3, and Vanilla JavaScript (E
 ## API Used
 - [REST Countries API](https://restcountries.com/) — Free and requires **no API key**.
 
-## How to Run
-1. Unzip the project folder.
-2. Open `index.html` directly in any modern web browser (or use VS Code Live Server).
-3. Search for any country name or click one of the quick suggestion buttons.
 
 ## Git & GitHub Workflow
 ```bash
